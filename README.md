@@ -1,7 +1,7 @@
 # Terraform : tutoriel pour débutant
 
 Code de la vidéo ItSkillsMaker « Terraform : tutoriel en français pour débutant ».
-Vidéo : (bientôt)
+Vidéo : https://youtu.be/GR_7u0jzWFY
 
 Une base PostgreSQL 17 dans Docker, créée par Terraform, sur ton ordinateur. Pas de compte AWS, donc pas de facture.
 Trois ressources : l'image, un volume pour les données, et le conteneur.
