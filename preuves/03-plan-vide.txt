@@ -1,0 +1,8 @@
+docker_volume.donnees: Refreshing state... [id=donnees-boutique]
+docker_image.postgres: Refreshing state... [id=sha256:7ca836c067afa3803fd1bdfe759372265d0b1918a1cae475a16f4490034b3408postgres:17-alpine]
+docker_container.base: Refreshing state... [id=bf6ce9772babd3395a2841a0e29109a6bbf6019e05b8586964a5f74a895d0035]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

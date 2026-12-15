@@ -1,0 +1,3 @@
+ERROR:  relation "clients" does not exist
+LINE 1: select * from clients;
+                      ^

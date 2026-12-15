@@ -1,0 +1,7 @@
+ id |  nom  
+----+-------
+  1 | Amina
+  2 | Lucas
+  3 | Sofia
+(3 rows)
+

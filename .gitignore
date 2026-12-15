@@ -1,0 +1,7 @@
+# Le state contient le mot de passe en clair : jamais dans Git.
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+# Les valeurs (mot de passe) restent sur ton poste.
+terraform.tfvars
